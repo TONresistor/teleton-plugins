@@ -18,7 +18,7 @@
     },
     {
       "name": "bitpont_bridge_quote",
-      "description": "Preview a native USDC bridge between Base and Solana."
+      "description": "Preview a USDC transfer between Base and Solana via deBridge."
     },
     {
       "name": "bitpont_payout_split",

@@ -5,7 +5,7 @@ Use these tools in direct messages to check a quote or plan a USDC split. The pl
 | Tool | Example input | Result |
 | --- | --- | --- |
 | `bitpont_swap_quote` | `{"sell":"SOL","amount":"0.1"}` | Estimated and minimum output for SOL to USDC on Solana. Set `sell` to `USDC` for the reverse. |
-| `bitpont_bridge_quote` | `{"source":"base","amount":"100"}` | Native USDC to Solana, including any additional source fee. Set `source` to `solana` for the reverse. |
+| `bitpont_bridge_quote` | `{"source":"base","amount":"100"}` | USDC to Solana via deBridge, including any additional source fee. Set `source` to `solana` for the reverse. |
 | `bitpont_payout_split` | `{"amount":"100","weights":[1,2]}` | USDC shares of 33.333333 and 66.666667 in the order supplied. |
 
 Pass a positive decimal string with up to nine whole digits and up to nine decimals for SOL or six for USDC. A split accepts 2 to 20 integer weights from 1 to 1,000,000.

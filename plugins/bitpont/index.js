@@ -135,7 +135,7 @@ export const tools = () => [
   tool("bitpont_swap_quote", "Preview a SOL to USDC or USDC to SOL swap on Solana.", {
     sell: { type: "string", enum: ["SOL", "USDC"] }, amount,
   }, swap),
-  tool("bitpont_bridge_quote", "Preview a native USDC bridge between Base and Solana.", {
+  tool("bitpont_bridge_quote", "Preview a USDC transfer between Base and Solana via deBridge.", {
     source: { type: "string", enum: ["base", "solana"] }, amount,
   }, bridge),
   tool("bitpont_payout_split", "Split a USDC budget by integer weights without sending funds.", {
