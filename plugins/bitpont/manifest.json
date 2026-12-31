@@ -1,0 +1,37 @@
+{
+  "id": "bitpont",
+  "name": "Bitpont",
+  "version": "1.0.0",
+  "description": "Preview SOL swaps, USDC bridges and weighted payout splits without a wallet.",
+  "author": {
+    "name": "Viorel Brisc",
+    "url": "https://github.com/viorelbrisc"
+  },
+  "license": "MIT",
+  "entry": "index.js",
+  "teleton": ">=0.9.0",
+  "sdkVersion": "^2.0.0",
+  "tools": [
+    {
+      "name": "bitpont_swap_quote",
+      "description": "Preview a SOL to USDC or USDC to SOL swap on Solana."
+    },
+    {
+      "name": "bitpont_bridge_quote",
+      "description": "Preview a native USDC bridge between Base and Solana."
+    },
+    {
+      "name": "bitpont_payout_split",
+      "description": "Split a USDC budget by integer weights without sending funds."
+    }
+  ],
+  "permissions": [],
+  "tags": [
+    "crypto",
+    "solana",
+    "usdc",
+    "quotes"
+  ],
+  "repository": "https://github.com/TONresistor/teleton-plugins",
+  "funding": null
+}
