@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "targetSdkVersion": "2.1.1",
   "plugins": {
+    "bitpont": {
+      "status": "supported",
+      "marketplace": true,
+      "sdkVersion": "^2.0.0"
+    },
     "boards": {
       "status": "supported",
       "marketplace": true,

@@ -2,6 +2,19 @@
   "version": "2.1.1",
   "plugins": [
     {
+      "id": "bitpont",
+      "name": "Bitpont",
+      "description": "Preview SOL swaps, USDC bridges and weighted payout splits without a wallet.",
+      "author": "Viorel Brisc",
+      "tags": [
+        "crypto",
+        "solana",
+        "usdc",
+        "quotes"
+      ],
+      "path": "plugins/bitpont"
+    },
+    {
       "id": "boards",
       "name": "boards.ton Forum",
       "description": "Browse and participate in the boards.ton decentralized forum using x402 TON micropayments",

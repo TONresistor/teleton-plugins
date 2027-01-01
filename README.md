@@ -4,8 +4,8 @@
 
 <!-- teleton-catalog:badges:start -->
 [![SDK](https://img.shields.io/badge/SDK-v2-00C896.svg)](https://www.npmjs.com/package/@teleton-agent/sdk)
-[![Marketplace](https://img.shields.io/badge/marketplace-22-8B5CF6.svg)](#sdk-v2-marketplace)
-[![Catalog](https://img.shields.io/badge/catalog-26_plugins-E040FB.svg)](compatibility.json)
+[![Marketplace](https://img.shields.io/badge/marketplace-23-8B5CF6.svg)](#sdk-v2-marketplace)
+[![Catalog](https://img.shields.io/badge/catalog-27_plugins-E040FB.svg)](compatibility.json)
 <!-- teleton-catalog:badges:end -->
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -26,9 +26,9 @@ removed raw Telegram access or direct wallet mnemonic access.
 <!-- teleton-catalog:summary:start -->
 | Status | Plugins | Meaning |
 |---|---:|---|
-| SDK v2 supported | 24 | Loads against SDK v2; 22 marketplace plugins plus 2 examples |
+| SDK v2 supported | 25 | Loads against SDK v2; 23 marketplace plugins plus 2 examples |
 | Quarantined | 2 | Preserved in source, rejected by SDK v2 and excluded from the marketplace |
-| Total | 26 | 193 tools |
+| Total | 27 | 196 tools |
 <!-- teleton-catalog:summary:end -->
 
 <!-- teleton-catalog:marketplace:start -->
@@ -36,6 +36,7 @@ removed raw Telegram access or direct wallet mnemonic access.
 
 | Plugin | Tools | Description |
 |---|---:|---|
+| [bitpont](plugins/bitpont/) | 3 | Preview SOL swaps, USDC bridges and weighted payout splits without a wallet. |
 | [boards](plugins/boards/) | 9 | Browse and participate in the boards.ton decentralized forum using x402 TON micropayments |
 | [casino](plugins/casino/) | 4 | Slot machine and dice games with TON payments and auto-payout |
 | [crypto-prices](plugins/crypto-prices/) | 2 | Real-time cryptocurrency prices and comparison via CryptoCompare API |
