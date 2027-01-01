@@ -44,6 +44,7 @@ test("swaps preserve SOL input and scale the USDC minimum", async (t) => {
 test("bridge uses exact base units, preserves the extra fee and rejects a different route", async (t) => {
   const fee = { amount: "1000000000000000", decimals: 18, symbol: "ETH" };
   let path = "/bridge/base/usdc/solana/usdc/";
+  let expiresAt = Date.now() + 30_000;
   stub(t, (url, body) => {
     assert.equal(url, "https://www.bitpont.com/api/v1/agent/bridge/quote");
     assert.equal(body.amount, "100000001");
@@ -53,13 +54,18 @@ test("bridge uses exact base units, preserves the extra fee and rejects a differ
       amount: body.amount, source: { chainId: body.sourceChain, address: body.from, decimals: 6 },
       destination: { chainId: body.destinationChain, address: body.to, decimals: 6 },
       outAmount: "99000001", minOut: "99000000", submitted: false, reviewUrl: path,
-      additionalSourceFee: fee,
+      additionalSourceFee: fee, expiresAt,
     };
   });
   const input = { source: "base", amount: "100.000001" };
   const result = await bridge.execute(input);
   assert.deepEqual(result.data.additionalSourceFee, fee);
+  assert.equal(result.data.expiresAtMs, expiresAt);
   assert.equal(result.data.reviewUrl, "https://www.bitpont.com/bridge/base/usdc/solana/usdc/#bridgeTicket");
+  for (expiresAt of [Date.now() - 1, null, undefined, "invalid"]) {
+    assert.equal((await bridge.execute(input)).success, false);
+  }
+  expiresAt = Date.now() + 30_000;
   path = "/bridge/solana/usdc/base/usdc/";
   assert.equal((await bridge.execute(input)).success, false);
 });

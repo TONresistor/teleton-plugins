@@ -85,7 +85,8 @@ async function bridge({ source, amount }) {
   const quote = await preview("bridge/quote", {
     sourceChain, destinationChain, from, to, amount: String(input), slippageBps: 50,
   });
-  if (quote.reviewUrl !== path || quote.amount !== String(input) ||
+  if (!Number.isSafeInteger(quote.expiresAt) || quote.expiresAt <= Date.now() ||
+      quote.reviewUrl !== path || quote.amount !== String(input) ||
       quote.source.chainId !== sourceChain || quote.destination.chainId !== destinationChain ||
       quote.source.address !== from || quote.destination.address !== to ||
       quote.source.decimals !== 6 || quote.destination.decimals !== 6) throw new Error("Wrong route");
